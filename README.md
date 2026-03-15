@@ -1,5 +1,6 @@
 # 💫 About Me:
-Hi there 👋 I'm Antra Chopra<br><br>🎓 B.Tech Computer Science Student  <br>💻 Passionate about Software Development & Problem Solving  <br>🚀 Exploring Web Development, Data Structures & Algorithms  <br>🔐 Interested in Computer Science  <br><br>I love building projects that solve real-world problems and constantly learning new technologies.  <br>Currently improving my coding skills and working on exciting projects to strengthen my development journey.<br><br>✨ Skills:<br>- C / C++<br>- Java / Python<br>- HTML, CSS, JavaScript<br>- Git & GitHub<br>- Data Structures & Algorithms<br><br>📌 Always open to collaboration and learning opportunities.
+Hi there 👋 I'm Antra Chopra<br><br>🎓 B.Tech Computer Science Student  <br>💻 Passionate about Software Development & Problem Solving  <br>🚀 Exploring Web Development, Data Structures & Algorithms  <br>🔐 Interested in Computer Science  <br><br>I love building projects that solve real-world problems and constantly learning new technologies.  <br>Currently improving my coding skills and working on exciting projects to strengthen my development journey.<br><br>✨ 
+ Always open to collaboration and learning opportunities.
 
 
 ## 🌐 Socials:
